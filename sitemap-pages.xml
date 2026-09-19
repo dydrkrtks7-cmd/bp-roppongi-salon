@@ -16,6 +16,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://deungchon-fullsalon-note.tipdesk.site/posts.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://deungchon-fullsalon-note.tipdesk.site/posts/gemini-coverage-20260719-0050.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -52,11 +57,6 @@
   </url>
   <url>
     <loc>https://deungchon-fullsalon-note.tipdesk.site/posts/gemini-coverage-20260721-0325.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://deungchon-fullsalon-note.tipdesk.site/posts.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
