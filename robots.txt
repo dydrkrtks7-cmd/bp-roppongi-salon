@@ -3,4 +3,3 @@ Allow: /
 
 Sitemap: https://deungchon-fullsalon-note.tipdesk.site/sitemap.xml
 Sitemap: https://deungchon-fullsalon-note.tipdesk.site/sitemap-pages.xml
-
